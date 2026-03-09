@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special Message</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="startScreen">
+
+<h2>Hai Nurrr...</h2>
+
+<p>Arrange the memories in the correct order!</p>
+
+<button onclick="startGame()">Start</button>
+
+</div>
+
+<div id="gameScreen" style="display:none">
+
+<h2 id="title">Arrange the memories in order</h2>
+
+<div id="progress">
+<div id="bar"></div>
+</div>
+
+<div id="timeline"></div>
+
+<div id="pool"></div>
+
+</div>
+
+<div id="slideshow"></div>
+
+<div id="message">
+
+<h2>A Message For You</h2>
+
+<p id="text"></p>
+
+</div>
+
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
